@@ -1,0 +1,14 @@
+{
+  "graph_recall_1b": 0.5019,
+  "graph_recall_2b": 0.6033,
+  "graph_recall_4b": 0.8866,
+  "graph_recall_8b": 0.9896,
+  "search_recall_1b": 0.98,
+  "search_recall_2b": 0.99,
+  "search_recall_4b": 0.99,
+  "search_recall_8b": 0.99,
+  "search_recall_f32": 0.99,
+  "bytes_1b": 10.0,
+  "bytes_4b": 28.0,
+  "bytes_f32": 192.0
+}
